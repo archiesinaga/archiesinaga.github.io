@@ -28,6 +28,38 @@
     "year": 2026
   },
   {
+    "id": "telaah",
+    "title": "Telaah: Document Research Agent for Indonesian Bank Reports",
+    "summary": "Local question-answering agent over IDX bank annual reports and OJK/BI regulations. It cites the page behind every figure and refuses when the documents do not contain the answer.",
+    "type": "tech",
+    "domain": "ai-ml",
+    "topics": [
+      "rag",
+      "llm-agents",
+      "evaluation",
+      "nlp"
+    ],
+    "tech": [
+      "Python",
+      "Qwen2.5-7B",
+      "Ollama",
+      "BGE-M3",
+      "Qdrant",
+      "BM25",
+      "ColPali",
+      "LangGraph",
+      "Gradio",
+      "MCP"
+    ],
+    "repo": "https://github.com/archiesinaga/telaah",
+    "details": "Runs on a 6 GB laptop GPU. Hybrid retrieval (dense + BM25, with a page-image ranking for charts), a router that sends each question to plain RAG, a facts table lookup, or a multi-step agent, and arithmetic done in Python instead of by the 7B model. The benchmark is the main part of the project: 450 dev questions plus held-out test splits frozen before any run, with every run reported, including the ones that did not help. On a 100-question held-out test: numeric accuracy 0.632 (dev 0.638, 95% interval about &plusmn;0.10) and all 8 unanswerable questions refused. A fine-tuned model was tried and <em>rejected</em> by the evaluation gate: no detectable gain in numeric accuracy, and more over-refusals.",
+    "note": "Weak spot, stated plainly: comparing two banks on figures that sit in detail tables rather than in the facts table scores about 0.07 numeric on a 30-question diagnostic set. Both test splits are model-written and model-reviewed, not human-reviewed. Source reports are not redistributed; the repository ships a prebuilt text index and a checksum-verified download.",
+    "image": "image/proj-telaah.webp",
+    "image_alt": "Telaah answering a two-bank question: the difference in total assets with the cited pages of each report",
+    "image_fit": "contain",
+    "year": 2026
+  },
+  {
     "id": "credit-risk",
     "title": "Credit Risk Model & Early Warning Dashboard",
     "summary": "End-to-end credit scoring model that tells a lender whether to approve, review or reject a borrower, and flags existing borrowers before they default.",
