@@ -1,5 +1,35 @@
 [
   {
+    "id": "football-analytics",
+    "title": "Football Analytics: Broadcast Video to Pitch Control & EPV",
+    "summary": "Turns a broadcast football clip into player tracking data with computer vision, then analyses it with pitch control and Expected Possession Value (EPV), the same models used on professional tracking data.",
+    "type": "tech",
+    "domain": "ai-ml",
+    "topics": [
+      "computer-vision",
+      "tracking",
+      "analytics",
+      "sports-analytics"
+    ],
+    "tech": [
+      "Python",
+      "YOLO",
+      "ByteTrack",
+      "OpenCV",
+      "scikit-learn",
+      "Pandas",
+      "SciPy",
+      "mplsoccer"
+    ],
+    "repo": "https://github.com/archiesinaga/football-analytics",
+    "details": "Two tracks joined by one data contract. <strong>Computer vision:</strong> pretrained YOLO detection, ByteTrack, colour-based team assignment (KMeans, 100% vote purity) and a per-frame homography from pitch keypoints turn a 30-second Bundesliga clip into tracking data in metres: 19 players tracked for the whole clip and valid pitch mapping on all 750 frames. A per-frame affine correction cut homography jitter frames from 21 to 6. <strong>Analytics:</strong> Spearman pitch control and EPV-added per pass, ported from Friends of Tracking and validated on a full Metrica match, where the assist for the first goal ranks 6th of 799 passes. I fixed a probability overshoot in the pitch control integration (totals up to 1.72, now 0.99–1.00) and an EPV edge case for set pieces taken from outside the touchline. On the broadcast clip, passes are detected from tracking alone: 9 passes in a Stuttgart build-up with no turnovers.",
+    "note": "Pretrained models only, no own annotation. Only players visible in the broadcast are tracked, the ball is found in 55% of frames (76% after interpolation), and passes on the broadcast clip are checked visually, not against official events. Broadcast footage is not redistributed; all rights stay with the DFL.",
+    "image": "image/proj-football-analytics.webp",
+    "image_alt": "Radar view and pitch control map built from broadcast tracking during a Stuttgart build-up pass",
+    "image_fit": "contain",
+    "year": 2026
+  },
+  {
     "id": "mnc-media-analytics",
     "title": "MNC Media Cross-Platform Analytics",
     "summary": "End-to-end analysis of how MNC Media's YouTube channels perform against competitors, and what users complain about in the RCTI+ and Vision+ streaming apps.",
