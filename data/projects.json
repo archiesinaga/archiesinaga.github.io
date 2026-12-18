@@ -192,7 +192,7 @@
   {
     "id": "document-approval",
     "title": "Digital Document Approval System",
-    "summary": "Role-based document workflow connecting administrators and managers across 8 manufacturing divisions, cutting the approval cycle from about a week to 2–3 days.",
+    "summary": "Prototype role-based document workflow connecting administrators and managers across 8 manufacturing divisions, built with one partner.",
     "type": "tech",
     "domain": "full-stack",
     "topics": [
@@ -210,7 +210,7 @@
       "Tailwind CSS"
     ],
     "repo": "https://github.com/archiesinaga/project-dms",
-    "details": "Built in a 2-person team at PT Sumatera Prima Fibreboard to replace paper memo routing between 8 divisions. Documents are uploaded, routed and approved through a role-gated API — only Manager and Standardization roles can act on an approval — with every decision, comment and status change written to an audit trail. Reduced the typical approval cycle from roughly one week to 2–3 days.",
+    "details": "Prototype built in a 2-person team at PT Sumatera Prima Fibreboard for document routing between 8 divisions. Documents are uploaded, routed and approved through a role-gated API — only Manager and Standardization roles can act on an approval — with every decision, comment and status change written to an audit trail.  It was a prototype and was not put into use.",
     "year": 2025
   },
   {

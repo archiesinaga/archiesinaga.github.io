@@ -4,12 +4,12 @@
   "avatar": "image/avatar.jpeg",
   "motto": "Turning messy business data into models, dashboards and tools that people actually use.",
   "headline_role": "Data Analyst | Machine Learning & Web Development",
-  "location": "Palembang, Indonesia",
+  "location": "Jakarta, Indonesia",
   "country": "Indonesia",
-  "region": "South Sumatra",
+  "region": "Jakarta",
   "timezone": "WIB (UTC+7)",
   "status_badge": "Available for Opportunities",
-  "about_text": "Informatics Engineering graduate from Universitas Sriwijaya (GPA 3.92/4.00, Cum Laude). I build credit risk models, analyse sales and operations data, and ship internal web tools — an LMS used by 600+ students, a document approval system across 8 factory divisions, and a vehicle tracker for 10–20 trucks a day. I care about results that hold up when someone checks them: calibrated models, leakage-free pipelines, and numbers I can trace back to the data.",
+  "about_text": "Informatics Engineering graduate from Universitas Sriwijaya (GPA 3.92/4.00, Cum Laude). I build credit risk models, analyse sales and operations data, and ship internal web tools — an LMS used by 600+ students, a prototype document approval system for 8 factory divisions, and a vehicle tracker for 10–20 trucks a day. I care about results that hold up when someone checks them: calibrated models, leakage-free pipelines, and numbers I can trace back to the data.",
   "target_roles": [
     "Data Analyst",
     "Business Analyst",
@@ -75,7 +75,7 @@
   "contact": {
     "email": "archiesinaga9@gmail.com",
     "phone": "+6281250233529",
-    "location": "Palembang, South Sumatra, Indonesia",
+    "location": "Jakarta, Indonesia",
     "responseTime": "< 24 Hours",
     "availability": "Open to Data Analyst, ML & Web Developer roles",
     "formEndpoint": "https://formspree.io/f/xljgplqn"

@@ -1,12 +1,40 @@
 [
   {
+    "id": "exp-bsi",
+    "role": "Risk and Scoring Analytics Intern, Consumer Risk Group (CRG)",
+    "org": "Bank Syariah Indonesia (BSI)",
+    "location": "Jakarta, Indonesia · On-site",
+    "period": "Dec 2026 - Present",
+    "isCurrent": true,
+    "summary": "Automating the Griya Portfolio Quality Review deck by replacing typed insight text with Excel formulas fed from SQL Server through Power Query, and making deck tables show or hide by current month with quarter-over-quarter comparison.",
+    "tags": [
+      "Excel",
+      "Power Query",
+      "SQL Server",
+      "Portfolio Quality",
+      "Credit Risk"
+    ],
+    "metrics": [
+      {
+        "label": "Deck Scope",
+        "val": "268 Slides",
+        "desc": "About 730 objects in the Griya Portfolio Quality Review deck"
+      },
+      {
+        "label": "Objects Automated",
+        "val": "~30",
+        "desc": "Done so far, including a KOL 1 to KOL 2 downgrade view; work is in progress"
+      }
+    ]
+  },
+  {
     "id": "exp-alc",
     "role": "Data Analyst",
     "org": "Alpha Omega Learning Center (ALC)",
     "location": "Palembang, Indonesia · Full-time",
-    "period": "Sep 2025 - Present",
-    "isCurrent": true,
-    "summary": "Tracked sign-up sources for 120 new students (Nov 2025), designed a referral program that brought in 10 more, and built and maintain the LMS tracking daily grades for 600+ students (launched Sep 2026).",
+    "period": "Sep 2025 - Dec 2026",
+    "isCurrent": false,
+    "summary": "Tracked sign-up sources for 120 new students (Nov 2025), designed a referral program that gives 50% off to both an enrolling student and the friend they invite, and built the LMS tracking daily grades for 600+ students (launched Sep 2026).",
     "tags": [
       "Data Analytics",
       "JavaScript",
@@ -35,7 +63,7 @@
     "location": "Indralaya, Indonesia · On-site",
     "period": "Jun 2025 - Aug 2025",
     "isCurrent": false,
-    "summary": "Built a Digital Document Approval System in Next.js connecting 8 manufacturing divisions, and co-built a vehicle tracking app recording departure times, trip duration and stops across 4 checkpoints.",
+    "summary": "Built a prototype document approval system for 8 divisions with one partner, and built a vehicle tracking app recording GPS departure times and stops across 4 checkpoints.",
     "tags": [
       "Next.js",
       "TypeScript",
@@ -46,19 +74,9 @@
     ],
     "metrics": [
       {
-        "label": "Approval Turnaround",
-        "val": "2-3 Days",
-        "desc": "Down from about 1 week, across 8 manufacturing divisions"
-      },
-      {
         "label": "Trucks Monitored",
         "val": "10-20/Day",
         "desc": "Across 4 checkpoints, replacing estimates with real trip data"
-      },
-      {
-        "label": "Divisions Connected",
-        "val": "8",
-        "desc": "Administrators and managers on one approval workflow"
       }
     ]
   },

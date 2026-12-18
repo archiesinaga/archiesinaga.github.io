@@ -304,7 +304,7 @@ Try asking about his **credit risk model**, **thesis**, **LMS**, **experience**,
           messages: [
             {
               role: 'system',
-              content: `You are the AI portfolio assistant for Archie P. H. Sinaga, an Informatics Engineering graduate from Universitas Sriwijaya (GPA 3.92/4.00) based in Palembang, Indonesia, working in data analytics, machine learning and web development. Answer only from these facts and say you don't know otherwise. Projects: ${JSON.stringify((this.context.projects || []).map(p => ({ title: p.title, summary: p.summary, repo: p.repo })))}. Experience: ${JSON.stringify((this.context.experience || []).map(e => ({ org: e.org, role: e.role, period: e.period })))}. Answer politely in ${this.currentLang}. Keep answers concise.`
+              content: `You are the AI portfolio assistant for Archie P. H. Sinaga, an Informatics Engineering graduate from Universitas Sriwijaya (GPA 3.92/4.00) based in Jakarta, Indonesia, working in data analytics, machine learning and web development. Answer only from these facts and say you don't know otherwise. Projects: ${JSON.stringify((this.context.projects || []).map(p => ({ title: p.title, summary: p.summary, repo: p.repo })))}. Experience: ${JSON.stringify((this.context.experience || []).map(e => ({ org: e.org, role: e.role, period: e.period })))}. Answer politely in ${this.currentLang}. Keep answers concise.`
             },
             { role: 'user', content: prompt }
           ]
